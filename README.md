@@ -16,6 +16,22 @@
 
 ---
 
+<!-- downstream-landing-20261201 -->
+
+## About this checkout
+
+**Routing architecture and integration guide**
+
+This checkout is a downstream fork of vLLM Semantic Router. The upstream website, playground, publications and news below describe the upstream project, not a release or deployment of this fork.
+
+[Repository development index](docs/agent/README.md) · [Source](src/) · [Configuration](config/) · [End-to-end tests](e2e/) · [Upstream documentation](https://vllm-semantic-router.com) · [Checkout and qualification guide](docs/downstream-checkout.md)
+
+Routing chooses or proposes a suitable model based on available signals. A route is not a capacity reservation, budget grant, tool permission or verified task outcome. Validate exact model/provider identity, fallback, abstention, privacy, quality and cost at the real integration boundary.
+
+The original upstream attribution and reference material are preserved below.
+
+<!-- /downstream-landing-20261201 -->
+
 ## About
 
 In the LLM era, the number of models is exploding. Different models vary across capability, scale, cost, and privacy boundaries. Choosing and connecting the right models to build semantic AI infrastructure is a system problem.
@@ -48,7 +64,7 @@ For platform notes, detailed setup options, and troubleshooting, see the **[Inst
 > + password: `vllm-sr`
 > <!-- markdownlint-enable MD004 MD032 -->
 
-## Latest News
+## Upstream announcements (historical)
 
 - [2026/03/24] Vision Paper Released: [The Workload-Router-Pool Architecture for LLM Inference Optimization](https://vllm-semantic-router.com/vision-paper)
 - [2026/03/10] v0.2 Released: [vLLM Semantic Router v0.2 Athena Release](https://vllm.ai/blog/v0.2-vllm-sr-athena-release)
